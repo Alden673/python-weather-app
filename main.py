@@ -13,8 +13,8 @@ def get_weather(city_name, api_key):
     Returns:
         dict: Weather data if successful, None otherwise
     """
-    # OpenWeatherMap API endpoint
-    base_url = "http://api.openweathermap.org/data/2.5/weather"
+    # OpenWeatherMap API endpoint (using HTTPS for secure communication)
+    base_url = "https://api.openweathermap.org/data/2.5/weather"
     
     # Parameters for the API request
     params = {
