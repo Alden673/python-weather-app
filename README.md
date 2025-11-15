@@ -53,13 +53,6 @@ Go to [https://openweathermap.org/api](https://openweathermap.org/api)
 - You'll see a default API key already generated for you
 - Copy this API key
 
-### Step 5: Add API Key to Replit
-- In your Replit project, click on "Secrets" (lock icon) in the left sidebar
-- Click "New Secret"
-- Enter the key name: `OPENWEATHER_API_KEY`
-- Paste your API key as the value
-- Click "Add Secret"
-
 ### Important Notes:
 - The free tier includes 1,000 API calls per day
 - API keys may take a few minutes to activate after creation
